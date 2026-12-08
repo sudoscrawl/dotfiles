@@ -1,9 +1,5 @@
 {
   "plugins": {
-    "ayu-vim": {
-      "rev": "01faacb4cb76e8cf72ad9858c581d80876260ab3",
-      "src": "https://github.com/ayu-theme/ayu-vim"
-    },
     "blink.cmp": {
       "rev": "3d3631f641e6e9b60066f269f435d23c524ceeb0",
       "src": "https://github.com/saghen/blink.cmp"
@@ -12,65 +8,33 @@
       "rev": "fd9a48ebbe6ec30d5dfcc5b42c243941ccdca1aa",
       "src": "https://github.com/saghen/blink.lib"
     },
-    "bufferline.nvim": {
-      "rev": "655133c3b4c3e5e05ec549b9f8cc2894ac6f51b3",
-      "src": "https://github.com/akinsho/bufferline.nvim"
-    },
     "catppuccin": {
       "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
       "src": "https://github.com/catppuccin/nvim"
+    },
+    "copilot.vim": {
+      "rev": "a12fd5672110c8aa7e3c8419e28c96943ca179be",
+      "src": "https://github.com/github/copilot.vim"
     },
     "gitsigns.nvim": {
       "rev": "c0862d382a35b7b45757d8d151a6a634c09bf3ce",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
-    "guts.nvim": {
-      "rev": "e033ab8d594159d79c099764f8e7c63a733aa471",
-      "src": "https://github.com/vossenwout/guts.nvim"
-    },
-    "indent-blankline.nvim": {
-      "rev": "f1e186e44d3b7f9ae918008e2c28ce37c6023d2d",
-      "src": "https://github.com/lukas-reineke/indent-blankline.nvim"
-    },
     "ipynb.nvim": {
       "rev": "9c06504b2597404eceda7da18fd68c0d55edbb4e",
       "src": "https://github.com/ajbucci/ipynb.nvim"
-    },
-    "kanagawa.nvim": {
-      "rev": "bb85e4bfc8d89b0e62c8fa53ccdd13d12e2f77b3",
-      "src": "https://github.com/rebelot/kanagawa.nvim"
-    },
-    "lualine.nvim": {
-      "rev": "221ce6b2d999187044529f49da6554a92f740a96",
-      "src": "https://github.com/nvim-lualine/lualine.nvim"
-    },
-    "luna.nvim": {
-      "rev": "727c19334528e1b8939f518d1ea43c4e62d98f91",
-      "src": "https://github.com/wtfox/luna.nvim"
     },
     "mason.nvim": {
       "rev": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
       "src": "https://github.com/mason-org/mason.nvim"
     },
-    "midnight.nvim": {
-      "rev": "6071709eab64e278770bf447f7eb626036412080",
-      "src": "https://github.com/sudoscrawl/midnight.nvim"
-    },
     "mini.pick": {
       "rev": "fda834789d64858c15e2a875770b3fca17c3d10c",
       "src": "https://github.com/nvim-mini/mini.pick"
     },
-    "noice.nvim": {
-      "rev": "7bfd942445fb63089b59f97ca487d605e715f155",
-      "src": "https://github.com/folke/noice.nvim"
-    },
     "nvim-lspconfig": {
       "rev": "4648fd8ba5c678d7e2db75ae44ffac269bb589d8",
       "src": "https://github.com/neovim/nvim-lspconfig"
-    },
-    "nvim-notify": {
-      "rev": "8701bece920b38ea289b457f902e2ad184131a5d",
-      "src": "https://github.com/rcarriga/nvim-notify"
     },
     "nvim-treesitter": {
       "rev": "52773f0d13a0c11d0c3ef33c14ab6ecc1c17148b",
@@ -84,41 +48,9 @@
       "rev": "d3733d933833a0e59b813ecec99341527adf0c28",
       "src": "https://github.com/stevearc/oil.nvim"
     },
-    "plenary.nvim": {
-      "rev": "74b06c6c75e4eeb3108ec01852001636d85a932b",
-      "src": "https://github.com/nvim-lua/plenary.nvim"
-    },
     "presence.nvim": {
       "rev": "87c857a56b7703f976d3a5ef15967d80508df6e6",
       "src": "https://github.com/andweeb/presence.nvim"
-    },
-    "render-markdown.nvim": {
-      "rev": "a67f826164c38c836fc6060f32b275c4c43317a7",
-      "src": "https://github.com/MeanderingProgrammer/render-markdown.nvim"
-    },
-    "solarized-osaka.nvim": {
-      "rev": "a21176efde15fab21fabda0bf2ba123ed6d7332d",
-      "src": "https://github.com/craftzdog/solarized-osaka.nvim"
-    },
-    "telescope.nvim": {
-      "rev": "1e1bab730218eaf97fce743be3f56e51075928ac",
-      "src": "https://github.com/nvim-telescope/telescope.nvim"
-    },
-    "tokyo-night-dark.nvim": {
-      "rev": "6071709eab64e278770bf447f7eb626036412080",
-      "src": "https://github.com/sudoscrawl/tokyo-night-dark.nvim"
-    },
-    "tokyonight.nvim": {
-      "rev": "cdc07ac78467a233fd62c493de29a17e0cf2b2b6",
-      "src": "https://github.com/folke/tokyonight.nvim"
-    },
-    "vague.nvim": {
-      "rev": "73f8aaa866bf3d14dd0b0ab9e48c11794c1cb7ab",
-      "src": "https://github.com/vague-theme/vague.nvim"
-    },
-    "vim": {
-      "rev": "99d4b7bf1a0a12f2d78f35a159384b1eb8aa9c15",
-      "src": "https://github.com/mountain-theme/vim"
     }
   }
 }
