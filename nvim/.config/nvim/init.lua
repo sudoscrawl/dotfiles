@@ -85,7 +85,24 @@ vim.pack.add({
 })
 
 
-require("mini.pick").setup()
+require("mini.pick").setup({
+    source = {
+        show_hidden = true,
+    }
+})
+
+MiniPick.registry.files = function()
+  MiniPick.builtin.cli({
+    command = {
+      "rg",
+      "--files",
+      "--hidden",
+      "-g",
+      "!.git",
+    },
+  })
+end
+
 require("oil").setup()
 require("mason").setup()
 -- require("noice").setup()
