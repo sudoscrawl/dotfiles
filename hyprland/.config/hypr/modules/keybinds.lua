@@ -53,6 +53,7 @@ hl.bind(config.modifier .. " + F5", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_A
 hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_AUDIO_SINK@ 1%+"), { locked = true, repeating = true })
 hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 1%-"),      { locked = true, repeating = true })
 hl.bind("XF86AudioMute",hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"),     { locked = true})
+hl.bind(config.modifier .. " + F1", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"), { locked = true})
 hl.bind(config.modifier .. " + XF86AudioMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"),  {locked = true})
 -- pause, previous and next from earphones
 hl.bind("XF86AudioPlay", hl.dsp.exec_cmd("playerctl play-pause"), {locked=true})

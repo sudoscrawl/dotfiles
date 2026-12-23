@@ -50,13 +50,13 @@ vim.keymap.set('n', 'bd', ":bdelete<CR>")
 vim.keymap.set('n', '<leader>m', ":Mason<CR>")
 
 
-vim.diagnostic.config({
+--[[ vim.diagnostic.config({
     underline = false,
     severity_sort = true,
     update_in_insert = false,
     float = { source = "if_many" },
     jump = { float = true },
-})
+}) ]]
 
 vim.keymap.set('n', '<leader>l', vim.diagnostic.open_float)
 
