@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Regenerates the finite wallpaper on the first start of each day.
+set -euo pipefail
+
+stamp="${XDG_STATE_HOME:-$HOME/.local/state}/daily-wallpaper"
+today="$(date +%F)"
+[[ -f "$stamp" && "$(<"$stamp")" == "$today" ]] && exit 0
+
+# Full path: Hyprland starts before .zshrc adds ~/.local/bin to PATH.
+"$HOME/.local/bin/finite" generate
+
+# awww-daemon starts alongside this script, so give it time to come up.
+for _ in {1..50}; do
+  awww query &>/dev/null && break
+  sleep 0.2
+done
+awww img "${XDG_DATA_HOME:-$HOME/.local/share}/finite/days-lived.png"
+
+# Written last, so a failed run is retried on the next start.
+mkdir -p "${stamp%/*}"
+echo "$today" > "$stamp"
