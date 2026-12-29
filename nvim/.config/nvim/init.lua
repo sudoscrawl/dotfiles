@@ -83,6 +83,7 @@ vim.pack.add({
     { src = gh("lewis6991/gitsigns.nvim")},
     { src = gh("ajbucci/ipynb.nvim")},
     { src = gh("github/copilot.vim")},
+    { src = gh("sudoscrawl/midnight.nvim")},
 })
 
 
@@ -110,6 +111,7 @@ require("mason").setup()
 require("gitsigns").setup()
 require("presence").setup()
 require("ipynb").setup()
+
 
 vim.lsp.enable({ "lua_ls", "ty",  "clangd",  "emmet_ls", "kotlin_lsp"})
 require("nvim-treesitter").setup({

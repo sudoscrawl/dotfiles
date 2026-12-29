@@ -28,6 +28,10 @@
       "rev": "2a6940af80375532e5e9e7c1f2fc6319a1b7a69d",
       "src": "https://github.com/mason-org/mason.nvim"
     },
+    "midnight.nvim": {
+      "rev": "ade0be830da815957e817328e8d9721d40b8310f",
+      "src": "https://github.com/sudoscrawl/midnight.nvim"
+    },
     "mini.pick": {
       "rev": "fda834789d64858c15e2a875770b3fca17c3d10c",
       "src": "https://github.com/nvim-mini/mini.pick"
