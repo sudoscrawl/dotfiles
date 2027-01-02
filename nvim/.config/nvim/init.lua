@@ -113,7 +113,7 @@ require("presence").setup()
 require("ipynb").setup()
 
 
-vim.lsp.enable({ "lua_ls", "ty",  "clangd",  "emmet_ls", "kotlin_lsp"})
+vim.lsp.enable({ "lua_ls", "ty",  "clangd",  "emmet_ls", "kotlin_lsp", "ts_ls"})
 require("nvim-treesitter").setup({
     ensure_installed = {
         "lua",
@@ -121,6 +121,7 @@ require("nvim-treesitter").setup({
         "bash",
         "json",
         "javascript",
+        "typescript",
         "c",
         "rust",
         "go"
